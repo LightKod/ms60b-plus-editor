@@ -1,0 +1,11 @@
+node_modules/
+dist/
+
+# Personal presets and pedal backups
+presets/
+*.zptc
+*.syx
+MS-60B+*.json
+*backup*.json
+
+.claude/

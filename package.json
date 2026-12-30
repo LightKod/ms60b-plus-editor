@@ -1,0 +1,21 @@
+{
+  "name": "ms60b-plus-editor",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Unofficial preset editor for the Zoom MS-60B+",
+  "scripts": {
+    "start": "node build.mjs --serve",
+    "build": "node build.mjs",
+    "type": "tsc --noEmit",
+    "test": "node build.mjs --test"
+  },
+  "dependencies": {
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3"
+  }
+}
